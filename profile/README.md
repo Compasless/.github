@@ -32,7 +32,7 @@ We asked for four clockwise quarter turns. The board logged a heading after each
 | Take 3 | 90.0° | 88.8° | 89.4° |
 | Take 4 | 89.6° | 89.3° | 89.5° |
 
-The chart uses the board’s reported differences, rounded to 0.1°. For the rehearsal, the headings were 95.0°, 184.4°, 272.8° and 2.1°. The last change crosses north, so it measures 360° − 272.8° + 2.1° = 89.3°. The table starts after turn one because the log summary gives no initial heading. These readings describe rotation. The vehicle could still drift sideways.
+The chart uses the differences printed in the run table. Take 3 lists 89.4° for its last turn. Subtracting the displayed headings gives 89.3° instead, a 0.1° discrepancy. For the rehearsal, the headings were 95.0°, 184.4°, 272.8° and 2.1°. The last change crosses north, so it measures 360° − 272.8° + 2.1° = 89.3°. The table starts after turn one because the log summary gives no initial heading. These readings describe rotation. The vehicle could still drift sideways.
 
 [Original run table](https://github.com/Compasless/arati_ws/blob/main/.claude/context/platform/srot-integration.md#the-video-runs-in-detail) · [The control settings we used](https://github.com/Compasless/srot-control-board/commit/f05edaf25e3856d41a474ee39a608fa2fd594004)
 
