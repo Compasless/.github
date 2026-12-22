@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="488" viewBox="0 0 1180 488" role="img" aria-labelledby="title desc">
+  <title id="title">Arati · How far did each 90° turn go?</title>
+  <desc id="desc">On 18 December 2026 we subtracted successive heading readings for five runs. In all five, the third turn was the shortest of the three measurable turns. Each column spans 88 to 90 degrees. Numbers follow in the table below.</desc>
+  <style>
+    text{font-family:-apple-system,BlinkMacSystemFont,Arial,sans-serif;fill:#f5f4f2;font-size:24px}
+    .axis{font-size:20px;fill:#bdc0c4}
+    .result{font-size:23px;font-family:ui-monospace,Consolas,monospace}
+    .header{font-size:22px;letter-spacing:1.8px;font-weight:600}
+    .reference{stroke:#55585a;stroke-dasharray:3 4;stroke-width:1.5}
+    .measure{transform-box:fill-box;transform-origin:right center}
+    @media (prefers-reduced-motion:no-preference){.measure{animation:draw 1.4s cubic-bezier(.2,.72,.1,1) both}}
+    @keyframes draw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  </style>
+  <rect width="1180" height="488" fill="#0b0c0e"/>
+  <text x="38" y="55" style="font-size:32px;font-weight:bold">How far did each 90° turn go?</text>
+  <text x="1134" y="53" text-anchor="end" class="axis">ARATI   /   18 DEC 2026</text>
+  <path stroke="#343539" stroke-width="2" d="M38 81H1140"/>
+  <text x="38" y="128" class="header">RUN</text>
+  <text x="38" y="190">Rehearsal</text>
+  <text x="38" y="244">Take 1</text>
+  <text x="38" y="298">Take 2</text>
+  <text x="38" y="352">Take 3</text>
+  <text x="38" y="406">Take 4</text>
+  <g transform="translate(210 0)">
+    <text x="0" y="128" class="header" >TURN 02</text>
+    <path class="reference" d="M0 149V425 M99 149V425 M198 149V425"/>
+    <text x="0" y="460" text-anchor="middle" class="axis">88°</text>
+    <text x="99" y="460" text-anchor="middle" class="axis">89°</text>
+    <text x="198" y="460" text-anchor="middle" class="axis">90°</text>
+    <g transform="translate(0 182)">
+      <path d="M0 0H198" stroke="#303136" stroke-width="2"/>
+      <g class="measure" style="animation-delay:0s"><path d="M138.6 0H198" stroke="#d3d7d9" stroke-width="5"/><circle cx="138.6" r="8" fill="#f5f4f2"/></g>
+      <text x="292" text-anchor="end" y="8" class="result">89.4°</text>
+    </g>
+    <g transform="translate(0 236)">
+      <path d="M0 0H198" stroke="#303136" stroke-width="2"/>
+      <g class="measure" style="animation-delay:0.1s"><path d="M188.1 0H198" stroke="#d3d7d9" stroke-width="5"/><circle cx="188.1" r="8" fill="#f5f4f2"/></g>
+      <text x="292" text-anchor="end" y="8" class="result">89.9°</text>
+    </g>
+    <g transform="translate(0 290)">
+      <path d="M0 0H198" stroke="#303136" stroke-width="2"/>
+      <g class="measure" style="animation-delay:0.2s"><path d="M148.5 0H198" stroke="#d3d7d9" stroke-width="5"/><circle cx="148.5" r="8" fill="#f5f4f2"/></g>
+      <text x="292" text-anchor="end" y="8" class="result">89.5°</text>
+    </g>
+    <g transform="translate(0 344)">
+      <path d="M0 0H198" stroke="#303136" stroke-width="2"/>
+      <g class="measure" style="animation-delay:0.30000000000000004s"><path d="M198 0H198" stroke="#d3d7d9" stroke-width="5"/><circle cx="198" r="8" fill="#f5f4f2"/></g>
+      <text x="292" text-anchor="end" y="8" class="result">90.0°</text>
+    </g>
+    <g transform="translate(0 398)">
+      <path d="M0 0H198" stroke="#303136" stroke-width="2"/>
+      <g class="measure" style="animation-delay:0.4s"><path d="M158.4 0H198" stroke="#d3d7d9" stroke-width="5"/><circle cx="158.4" r="8" fill="#f5f4f2"/></g>
+      <text x="292" text-anchor="end" y="8" class="result">89.6°</text>
+    </g>
+  </g>
+  <g transform="translate(531 0)">
+    <text x="0" y="128" class="header" style="fill:#ff655b">TURN 03</text>
+    <path class="reference" d="M0 149V425 M99 149V425 M198 149V425"/>
+    <text x="0" y="460" text-anchor="middle" class="axis">88°</text>
+    <text x="99" y="460" text-anchor="middle" class="axis">89°</text>
+    <text x="198" y="460" text-anchor="middle" class="axis">90°</text>
+    <g transform="translate(0 182)">
+      <path d="M0 0H198" stroke="#303136" stroke-width="2"/>
+      <g class="measure" style="animation-delay:0s"><path d="M39.6 0H198" stroke="#ff6257" stroke-width="5"/><circle cx="39.6" r="8" fill="#ff6257"/></g>
+      <text x="292" text-anchor="end" y="8" class="result">88.4°</text>
+    </g>
+    <g transform="translate(0 236)">
+      <path d="M0 0H198" stroke="#303136" stroke-width="2"/>
+      <g class="measure" style="animation-delay:0.1s"><path d="M59.4 0H198" stroke="#ff6257" stroke-width="5"/><circle cx="59.4" r="8" fill="#ff6257"/></g>
+      <text x="292" text-anchor="end" y="8" class="result">88.6°</text>
+    </g>
+    <g transform="translate(0 290)">
+      <path d="M0 0H198" stroke="#303136" stroke-width="2"/>
+      <g class="measure" style="animation-delay:0.2s"><path d="M59.4 0H198" stroke="#ff6257" stroke-width="5"/><circle cx="59.4" r="8" fill="#ff6257"/></g>
+      <text x="292" text-anchor="end" y="8" class="result">88.6°</text>
+    </g>
+    <g transform="translate(0 344)">
+      <path d="M0 0H198" stroke="#303136" stroke-width="2"/>
+      <g class="measure" style="animation-delay:0.30000000000000004s"><path d="M79.2 0H198" stroke="#ff6257" stroke-width="5"/><circle cx="79.2" r="8" fill="#ff6257"/></g>
+      <text x="292" text-anchor="end" y="8" class="result">88.8°</text>
+    </g>
+    <g transform="translate(0 398)">
+      <path d="M0 0H198" stroke="#303136" stroke-width="2"/>
+      <g class="measure" style="animation-delay:0.4s"><path d="M128.7 0H198" stroke="#ff6257" stroke-width="5"/><circle cx="128.7" r="8" fill="#ff6257"/></g>
+      <text x="292" text-anchor="end" y="8" class="result">89.3°</text>
+    </g>
+  </g>
+  <g transform="translate(852 0)">
+    <text x="0" y="128" class="header" >TURN 04</text>
+    <path class="reference" d="M0 149V425 M99 149V425 M198 149V425"/>
+    <text x="0" y="460" text-anchor="middle" class="axis">88°</text>
+    <text x="99" y="460" text-anchor="middle" class="axis">89°</text>
+    <text x="198" y="460" text-anchor="middle" class="axis">90°</text>
+    <g transform="translate(0 182)">
+      <path d="M0 0H198" stroke="#303136" stroke-width="2"/>
+      <g class="measure" style="animation-delay:0s"><path d="M128.7 0H198" stroke="#d3d7d9" stroke-width="5"/><circle cx="128.7" r="8" fill="#f5f4f2"/></g>
+      <text x="292" text-anchor="end" y="8" class="result">89.3°</text>
+    </g>
+    <g transform="translate(0 236)">
+      <path d="M0 0H198" stroke="#303136" stroke-width="2"/>
+      <g class="measure" style="animation-delay:0.1s"><path d="M138.6 0H198" stroke="#d3d7d9" stroke-width="5"/><circle cx="138.6" r="8" fill="#f5f4f2"/></g>
+      <text x="292" text-anchor="end" y="8" class="result">89.4°</text>
+    </g>
+    <g transform="translate(0 290)">
+      <path d="M0 0H198" stroke="#303136" stroke-width="2"/>
+      <g class="measure" style="animation-delay:0.2s"><path d="M148.5 0H198" stroke="#d3d7d9" stroke-width="5"/><circle cx="148.5" r="8" fill="#f5f4f2"/></g>
+      <text x="292" text-anchor="end" y="8" class="result">89.5°</text>
+    </g>
+    <g transform="translate(0 344)">
+      <path d="M0 0H198" stroke="#303136" stroke-width="2"/>
+      <g class="measure" style="animation-delay:0.30000000000000004s"><path d="M138.6 0H198" stroke="#d3d7d9" stroke-width="5"/><circle cx="138.6" r="8" fill="#f5f4f2"/></g>
+      <text x="292" text-anchor="end" y="8" class="result">89.4°</text>
+    </g>
+    <g transform="translate(0 398)">
+      <path d="M0 0H198" stroke="#303136" stroke-width="2"/>
+      <g class="measure" style="animation-delay:0.4s"><path d="M148.5 0H198" stroke="#d3d7d9" stroke-width="5"/><circle cx="148.5" r="8" fill="#f5f4f2"/></g>
+      <text x="292" text-anchor="end" y="8" class="result">89.5°</text>
+    </g>
+  </g>
+</svg>
