@@ -19,7 +19,9 @@
 
 We asked for four clockwise quarter turns. The board logged a heading after each one. Subtract adjacent headings and you get three angles per run. **Turn three came up shortest in all five comparisons.**
 
-[![Five runs plotted against 90 degrees. Turn three ranged from 88.4 to 89.3 degrees. The underlying numbers are available below.](https://raw.githubusercontent.com/Compasless/.github/main/profile/assets/turns.svg)](https://github.com/Compasless/arati_ws/blob/main/.claude/context/platform/srot-integration.md#the-video-runs-in-detail)
+[Explore the turns on a compass](https://compasless.github.io/turns/) · [Download the readings](https://compasless.github.io/turns/turns.csv)
+
+[![Five runs plotted against 90 degrees. Turn three ranged from 88.4 to 89.3 degrees. The underlying numbers are available below.](https://raw.githubusercontent.com/Compasless/.github/main/profile/assets/turns.svg)](https://compasless.github.io/turns/)
 
 <details>
 <summary>Read the 15 measurements and check the arithmetic</summary>
