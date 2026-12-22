@@ -1,6 +1,6 @@
 [![Compasless. Find the problem. Solve it, anyhow. Open-source robotics in Dhaka, Bangladesh. A CAD rendering of Arati.](https://raw.githubusercontent.com/Compasless/.github/main/profile/assets/compasless.png)](https://compasless.github.io/)
 
-[**Website**](https://compasless.github.io/)　·　[Watch the dive](https://compasless.github.io/arati_ws/#sauvc-video)　·　[Why Arati · আরতি](https://compasless.github.io/arati_ws/why-arati.html)　·　[Build Arati](https://github.com/Compasless/arati_ws#run-it)
+[**Website**](https://compasless.github.io/)　·　[Engineering](https://compasless.github.io/engineering/)　·　[Watch the dive](https://compasless.github.io/#film)　·　[Why Arati · আরতি](https://compasless.github.io/arati_ws/why-arati.html)　·　[Build Arati](https://github.com/Compasless/arati_ws#run-it)
 
 **We build robots in Dhaka and publish what it takes to make them work.** Our first machine is [Arati](https://compasless.github.io/arati_ws/), an autonomous underwater vehicle. You can follow a command from a mission written in Python to the spin of a propeller.
 
@@ -41,6 +41,8 @@ The chart uses the differences printed in the run table. Take 3 lists 89.4° for
 </details>
 
 ## Follow a command
+
+[Trace the command across five stages, replay 46 depth readings and run the test locally.](https://compasless.github.io/engineering/)
 
 | Where to look | What you can inspect |
 |---|---|
