@@ -1,7 +1,7 @@
 blank_issues_enabled: true
 contact_links:
   - name: Ask a question
-    url: https://github.com/Compasless/arati_ws/discussions
+    url: https://github.com/Compasless/community/discussions
     about: Not sure it's a fault? Start here
   - name: Try it in your browser first
     url: https://compasless.github.io/bondor/

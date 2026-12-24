@@ -4,7 +4,7 @@
 
 Our first machine is **Arati**, a vehicle that swims underwater on its own. We designed its control board, wrote the firmware and built the software that runs it. The code is here, with the measurements behind it.
 
-**[Website](https://compasless.github.io/)** &nbsp;·&nbsp; **[Arati in 3D](https://compasless.github.io/arati/)** &nbsp;·&nbsp; **[SROT board](https://compasless.github.io/srot/)** &nbsp;·&nbsp; **[Blog](https://compasless.github.io/blog/)** &nbsp;·&nbsp; **[Build Arati](https://github.com/Compasless/arati_ws#run-it)**
+**[Website](https://compasless.github.io/)** &nbsp;·&nbsp; **[Arati in 3D](https://compasless.github.io/arati/)** &nbsp;·&nbsp; **[SROT board](https://compasless.github.io/srot/)** &nbsp;·&nbsp; **[Blog](https://compasless.github.io/blog/)** &nbsp;·&nbsp; **[Build Arati](https://github.com/Compasless/arati_ws#run-it)** &nbsp;·&nbsp; **[Community](https://github.com/Compasless/community/discussions)**
 
 <p>
 <a href="https://compasless.github.io/arati/#run"><img src="https://raw.githubusercontent.com/Compasless/.github/main/profile/assets/pool.jpg" width="32.5%" alt="Photo: Arati swimming on its own in a pool, December 2026"></a>
@@ -66,5 +66,7 @@ The chart uses the differences printed in the run table. Take 3 lists 89.4° for
 ## Who we are
 
 [Muhammad Fahim Faisal](https://fh1m.me/) works on perception, mission software and the link to the controller. [Rakibul Islam](https://rakibulislam1.github.io/portfolio/) works on the vehicle hardware, the SROT electronics and the Hengla firmware. [Why the robot is called Arati](https://compasless.github.io/arati_ws/why-arati.html).
+
+**Come and talk.** Questions, broken robots and good graphs live in [the community](https://github.com/Compasless/community/discussions). There’s a mystery in there too: [turn three is always the shortest](https://github.com/Compasless/community/discussions/5), and we don’t know why.
 
 **Build with us.** If your hull behaves differently, [open an issue](https://github.com/Compasless/arati_ws/issues/new) with the hardware, the command and a short trace. Each repository has its own license and build steps.
