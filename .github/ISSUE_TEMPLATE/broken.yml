@@ -1,0 +1,37 @@
+name: Something's broken
+description: A fault you've seen, and can probably make happen again
+body:
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+      description: And what did you expect? A photo or a graph is great.
+    validations: { required: true }
+  - type: textarea
+    id: again
+    attributes:
+      label: How do we make it happen?
+      description: The commands, in order. Or what the robot was doing.
+    validations: { required: true }
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where was it?
+      options: ["On a computer, no hardware", "In simulation", "On the bench", "In water", "Something else"]
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes:
+      label: Which version?
+      description: The commit, or the firmware version it prints when it starts
+  - type: textarea
+    id: log
+    attributes:
+      label: The last lines it printed
+      render: text
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: Is anybody at risk?
+      options:
+        - label: A motor moved, or didn't stop, when nobody asked it to

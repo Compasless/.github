@@ -1,0 +1,13 @@
+name: An idea
+description: Something it should do
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What should it do, and who for?
+    validations: { required: true }
+  - type: textarea
+    id: know
+    attributes:
+      label: How would we know it worked?
+      description: What would you measure?
